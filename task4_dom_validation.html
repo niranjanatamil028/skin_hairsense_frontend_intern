@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input type="password" id="pass" placeholder="Password" />
+<p id="msg"></p>
+
+<script>
+document.getElementById("pass").addEventListener("input", function() {
+  if (this.value.length < 6) {
+    msg.innerText = "Weak Password";
+  } else {
+    msg.innerText = "Strong Password";
+  }
+});
+</script>
+</body>
+</html>

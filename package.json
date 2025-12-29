@@ -1,0 +1,14 @@
+{
+  "name": "cognifyz-fullstack-internship",
+  "version": "1.0.0",
+  "description": "Cognifyz Full Stack Internship Tasks",
+  "main": "task1_basic_html_server.js",
+  "scripts": {
+    "start": "node task1_basic_html_server.js"
+  },
+  "author": "Niranjana Tamil",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<button onclick="load()">Load API</button>
+<p id="data"></p>
+
+<script>
+function load() {
+  fetch("https://api.publicapis.org/entries")
+    .then(res => res.json())
+    .then(data => {
+      document.getElementById("data").innerText =
+        data.entries[0].API;
+    });
+}
+</script>
+</body>
+</html>
